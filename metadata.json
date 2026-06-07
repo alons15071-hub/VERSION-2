@@ -1,0 +1,6 @@
+{
+  "name": "Smart Launch",
+  "description": "Sincronización logística en tiempo real para las operaciones portuarias y de lanchas más de alta gama en Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
